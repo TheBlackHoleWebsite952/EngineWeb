@@ -6,3 +6,8 @@ body {
 #target {
     display: none;
 }
+
+#startButton {
+    background-color: #A8FF00
+    color: #240044;
+}
