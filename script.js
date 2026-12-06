@@ -1,6 +1,7 @@
 let button = document.getElementById("startButton");
 let scoreDisplay = document.getElementById("scoreDisplay")
 let gameStarted = false
+let timeLeft = 30
 let target = document.getElementById("target")
 let score = 0;
 let p = document.getElementById("gameMessage");
@@ -22,3 +23,7 @@ target.addEventListener("click", function() {
         target.style.top = randomY + "px"
 }
 });
+
+setInterval(function() {
+    timeLeft--
+}, 1000);
