@@ -1,0 +1,19 @@
+let button = document.getElementById("startButton");
+let scoreDisplay = document.getElementById("scoreDisplay")
+let gameStarted = false
+let target = document.getElementById("target")
+let score = 0;
+let p = document.getElementById("gameMessage");
+button.addEventListener("click", function() {
+    alert("This is Mouse Archery! Have fun!")
+    gameStarted = true
+    p.textContent = "Let the game begin!"
+    scoreDisplay.textContent = "Score: " + score;
+});
+
+target.addEventListener("click", function() {
+    if (gameStarted === true) {
+        score++;
+        scoreDisplay.textContent = "Score: " + score;
+}
+});
