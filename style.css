@@ -7,6 +7,8 @@ body {
     display: none;
     position: absolute;
     cursor: crosshair;
+    left: 150px;
+    top: 100px;
 }
 
 #startButton {
@@ -26,3 +28,4 @@ body {
     border: 2px solid white;
     position: relative;
 }
+
