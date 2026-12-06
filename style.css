@@ -10,4 +10,5 @@ body {
 #startButton {
     background-color: #A8FF00;
     color: #240044;
+    box-shadow: 0 0 20px #A8FF00;
 }
