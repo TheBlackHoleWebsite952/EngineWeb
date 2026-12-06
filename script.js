@@ -1,6 +1,6 @@
 let button = document.getElementById("startButton");
 let scoreDisplay = document.getElementById("scoreDisplay")
-let timerDisplay = document.getElementById("scoreDisplay")
+let timerDisplay = document.getElementById("timerDisplay")
 let gameStarted = false
 let timeLeft = 30
 let target = document.getElementById("target")
@@ -13,19 +13,20 @@ button.addEventListener("click", function() {
     timerDisplay.style.display = "block"
     p.textContent = "Let the game begin!"
     scoreDisplay.textContent = "Score: " + score;
+    setInterval(function() {
+        timeLeft--
+        timerDisplay.textContent = "TIME: " + timeLeft;
+}, 1000);
+     
 });
 
 target.addEventListener("click", function() {
     if (gameStarted === true) {
         score++;
         scoreDisplay.textContent = "Score: " + score;
-        let randomX = Math.floor(Math.random() * 400 - target.offsetWidth)
-        let randomY = Math.floor(Math.random() * 300 - target.offsetHeight)
+        let randomX = Math.floor(Math.random() * (400 - target.offsetWidth))
+        let randomY = Math.floor(Math.random() * (300 - target.offsetHeight))
         target.style.left = randomX + "px"
         target.style.top = randomY + "px"
 }
 });
-
-setInterval(function() {
-    timeLeft--
-}, 1000);
