@@ -7,6 +7,7 @@ let p = document.getElementById("gameMessage");
 button.addEventListener("click", function() {
     alert("This is Mouse Archery! Have fun!")
     gameStarted = true
+    target.style.display = "block"
     p.textContent = "Let the game begin!"
     scoreDisplay.textContent = "Score: " + score;
 });
