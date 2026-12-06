@@ -25,6 +25,13 @@ body {
 #gameArea {
     width: 400px;
     height: 300px;
+
+#target {
+    display: none;
+
+
+
+
     border: 2px solid white;
     position: relative;
 }
