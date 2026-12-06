@@ -18,3 +18,6 @@ target.addEventListener("click", function() {
         scoreDisplay.textContent = "Score: " + score;
 }
 });
+
+let randomX = Math.floor(Math.random() * 400)
+let randomY = Math.floor(Math.random() * 300)
