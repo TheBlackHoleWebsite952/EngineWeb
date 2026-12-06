@@ -1,5 +1,6 @@
 let button = document.getElementById("startButton");
 let scoreDisplay = document.getElementById("scoreDisplay")
+let timerDisplay = document.getElementById("scoreDisplay")
 let gameStarted = false
 let timeLeft = 30
 let target = document.getElementById("target")
@@ -9,6 +10,7 @@ button.addEventListener("click", function() {
     alert("This is Mouse Archery! Have fun!")
     gameStarted = true
     target.style.display = "block"
+    timerDisplay.style.display = "block"
     p.textContent = "Let the game begin!"
     scoreDisplay.textContent = "Score: " + score;
 });
