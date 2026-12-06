@@ -25,14 +25,12 @@ body {
 #gameArea {
     width: 400px;
     height: 300px;
-}
-
-#timerDisplay {
-    display: none;
-}
-
-
     border: 2px solid white;
     position: relative;
 }
 
+
+
+#timerDisplay {
+    display: none;
+}
