@@ -5,6 +5,8 @@ body {
 
 #target {
     display: none;
+    position: absolute;
+    cursor: crosshair;
 }
 
 #startButton {
@@ -16,4 +18,11 @@ body {
 #startButton:hover {
     transition: box-shadow 0.3s ease;
     box-shadow: 0 0 50px #A8FF00;
+}
+
+#gameArea {
+    width: 400px;
+    height: 300px;
+    border: 2px solid white;
+    position: relative;
 }
