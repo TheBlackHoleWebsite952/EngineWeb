@@ -16,8 +16,8 @@ target.addEventListener("click", function() {
     if (gameStarted === true) {
         score++;
         scoreDisplay.textContent = "Score: " + score;
-        let randomX = Math.floor(Math.random() * 400)
-        let randomY = Math.floor(Math.random() * 300)
+        let randomX = Math.floor(Math.random() * 400 - target.offsetWidth)
+        let randomY = Math.floor(Math.random() * 300 - target.offsetHeight)
         target.style.left = randomX + "px"
         target.style.top = randomY + "px"
 }
