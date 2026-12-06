@@ -12,3 +12,7 @@ body {
     color: #240044;
     box-shadow: 0 0 20px #A8FF00;
 }
+
+#startButton:hover {
+    box-shadow: 0 0 50px #A8FF00;
+}
