@@ -39,3 +39,7 @@ body {
 #timerDisplay { 
   display: none; 
 }
+
+#gameCard1 {
+    color: #e63946;
+}
