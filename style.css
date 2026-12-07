@@ -1,36 +1,36 @@
-body {
-    background-color: #000080;
-    color: white;
+body { 
+  background-color: #000080; 
+  color: white; 
+} 
+
+#target { 
+  display: none; 
+  position: absolute; 
+  cursor: crosshair; 
+  left: 150px; 
+  top: 100px; 
+  /* Make sure your HTML element has content, or add width/height/background here */
+} 
+
+#startButton { 
+  background-color: #A8FF00; 
+  color: #240044; 
+  box-shadow: 0 0 20px #A8FF00; 
+  transition: box-shadow 0.3s ease; /* Moved here for smooth hover-out */
+} 
+
+#startButton:hover { 
+  box-shadow: 0 0 50px #A8FF00; 
+} 
+
+#gameArea { 
+  width: 400px; 
+  height: 300px; 
+  border: 2px solid white; 
+  position: relative; 
+} 
+
+#timerDisplay { 
+  display: none; 
 }
 
-#target {
-    display: none;
-    position: absolute;
-    cursor: crosshair;
-    left: 150px;
-    top: 100px;
-}
-
-#startButton {
-    background-color: #A8FF00;
-    color: #240044;
-    box-shadow: 0 0 20px #A8FF00;
-}
-
-#startButton:hover {
-    transition: box-shadow 0.3s ease;
-    box-shadow: 0 0 50px #A8FF00;
-}
-
-#gameArea {
-    width: 400px;
-    height: 300px;
-    border: 2px solid white;
-    position: relative;
-}
-
-
-
-#timerDisplay {
-    display: none;
-}
