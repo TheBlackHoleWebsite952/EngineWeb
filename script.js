@@ -25,7 +25,7 @@ timer = setInterval(function() {
              clearInterval(timer)
              gameStarted = false
              p.textContent = "GAME OVER!"
-             target.style.display = "none"
+             target.style.display = "none";
 }
 
 }, 1000);
