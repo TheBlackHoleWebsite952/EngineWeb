@@ -13,9 +13,13 @@ button.addEventListener("click", function() {
     timerDisplay.style.display = "block"
     p.textContent = "Let the game begin!"
     scoreDisplay.textContent = "Score: " + score;
-    setInterval(function() {
+let timer = setInterval(function() {
         timeLeft--
         timerDisplay.textContent = "TIME: " + timeLeft;
+        if (timeLeft === 0){
+             clearInterval(timer)
+}
+
 }, 1000);
      
 });
@@ -30,3 +34,4 @@ target.addEventListener("click", function() {
         target.style.top = randomY + "px"
 }
 });
+
