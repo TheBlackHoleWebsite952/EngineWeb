@@ -9,14 +9,13 @@ body {
   cursor: crosshair; 
   left: 150px; 
   top: 100px; 
-  /* Make sure your HTML element has content, or add width/height/background here */
 } 
 
 #startButton { 
   background-color: #A8FF00; 
   color: #240044; 
   box-shadow: 0 0 20px #A8FF00; 
-  transition: box-shadow 0.3s ease; /* Moved here for smooth hover-out */
+  transition: box-shadow 0.3s ease;
 } 
 
 #startButton:hover { 
