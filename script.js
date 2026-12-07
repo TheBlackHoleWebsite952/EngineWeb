@@ -23,7 +23,7 @@ timer = setInterval(function() {
         timerDisplay.textContent = "TIME: " + timeLeft;
         if (timeLeft === 0){
              clearInterval(timer)
-             gameStarted = false\
+             gameStarted = false
              p.textContent = "GAME OVER!"
              target.style.display = "none"
 }
