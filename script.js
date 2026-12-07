@@ -8,6 +8,8 @@ let score = 0;
 let p = document.getElementById("gameMessage");
 button.addEventListener("click", function() {
     alert("This is Mouse Archery! Have fun!")
+    timeLeft = 30
+    score = 0
     gameStarted = true
     target.style.display = "block"
     timerDisplay.style.display = "block"
