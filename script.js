@@ -9,6 +9,7 @@ let p = document.getElementById("gameMessage");
 button.addEventListener("click", function() {
     alert("This is Mouse Archery! Have fun!")
     timeLeft = 30
+    timerDisplay.textContent = "TIME: " + timeLeft;
     score = 0
     gameStarted = true
     target.style.display = "block"
