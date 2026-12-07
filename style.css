@@ -1,11 +1,13 @@
-body { 
+body {
   height: 100vh;
+  margin: 0;
   display: flex;
+  flex-direction: column;
   justify-content: center;
-  align-items: center;
-  background-color: #000080; 
-  color: white; 
-} 
+  background-color: #000080;
+  color: white;
+}
+
 
 #target { 
   display: none; 
