@@ -18,6 +18,7 @@ let timer = setInterval(function() {
         timerDisplay.textContent = "TIME: " + timeLeft;
         if (timeLeft === 0){
              clearInterval(timer)
+             gameStarted = false
 }
 
 }, 1000);
