@@ -1,6 +1,9 @@
 let button = document.getElementById("startButton");
 let scoreDisplay = document.getElementById("scoreDisplay")
 let timerDisplay = document.getElementById("timerDisplay")
+let highScore = Number(localStorage.getItem("highScore")) || 0;
+let highScoreDisplay = document.getElementById("highScoreDisplay")
+highScoreDisplay.textContent = "High Score: " + highScore
 let timer
 let gameStarted = false
 let timeLeft = 30
@@ -24,6 +27,11 @@ timer = setInterval(function() {
         if (timeLeft === 0){
              clearInterval(timer)
              gameStarted = false
+             if (score > highScore){
+                 highScore = score
+                 highScoreDisplay.textContent = "High Score: " + highScore
+                 localStorage.setItem("highScore", score);
+             }
              p.textContent = "GAME OVER!"
              target.style.display = "none";
 }
