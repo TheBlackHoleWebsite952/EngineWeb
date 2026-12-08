@@ -52,5 +52,6 @@ body {
 
 .game-card:hover {
   border: 2px solid #F5E8AA;
-  background-color: #F6CEFC
+  background-color: #F6CEFC;
+  transition: background-color 0.3s ease, border 0.3s ease;
 }
