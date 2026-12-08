@@ -29,8 +29,8 @@ timer = setInterval(function() {
              gameStarted = false
              if (score > highScore){
                  highScore = score
-                 highScoreDisplay.textContent = "High Score: " + highScore
-                 localStorage.setItem("highScore", score);
+                 localStorage.setItem("highScore", score)
+                 highScoreDisplay.textContent = "High Score: " + highScore;
              }
              p.textContent = "GAME OVER!"
              target.style.display = "none";
