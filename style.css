@@ -36,6 +36,15 @@ body {
   position: relative; 
 } 
 
+.game-card {
+  background-color: #C8A2C8;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #802F1F
+}
+
+
 #timerDisplay { 
   display: none; 
 }
