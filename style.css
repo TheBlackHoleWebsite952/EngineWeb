@@ -41,7 +41,8 @@ body {
   text-decoration: none;
   padding: 10px 20px;
   border-radius: 8px;
-  color: #802F1F
+  color: #802F1F;
+  border: 2px dashed #FFFD74;
 }
 
 
