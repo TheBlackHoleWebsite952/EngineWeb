@@ -55,3 +55,16 @@ body {
   background-color: #F6CEFC;
   transition: background-color 0.3s ease, border 0.3s ease;
 }
+
+#gameArea2 { 
+  width: 400px; 
+  height: 400px; 
+  border: 2px solid white; 
+  position: relative; 
+} 
+
+#fih {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
