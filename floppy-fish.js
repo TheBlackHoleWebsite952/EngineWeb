@@ -1,7 +1,8 @@
 let fih = document.getElementById("fih");
 let velocity = 0;
-let gravity = 0.5;
-fih.addEventListener("pointerdown", function() {
+let gravity = 0.2;
+let gameArea2 = document.getElementById("gameArea2")
+gameArea2.addEventListener("pointerdown", function() {
    velocity = -8;
 });
 
