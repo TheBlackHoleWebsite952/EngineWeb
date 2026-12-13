@@ -1,3 +1,4 @@
+console.log("FLOPPY FISH JS IS ALIVE!");
 let fih = document.getElementById("fih");
 let velocity = 0;
 let gravity = 0.2;
