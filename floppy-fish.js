@@ -32,5 +32,8 @@ setInterval(function() {
       fih.style.top = (gameArea2.clientHeight - fih.offsetHeight) + "px";
       velocity = 0;
     }
+     if (fih.offsetTop < 0) {
+      fih.style.top = 0px;
+      velocity = 0;
   }
 }, 20);
