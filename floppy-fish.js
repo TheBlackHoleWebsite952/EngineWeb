@@ -33,7 +33,8 @@ setInterval(function() {
       velocity = 0;
     }
      if (fih.offsetTop < 0) {
-      fih.style.top = 0px;
+      fih.style.top = "0px";
       velocity = 0;
+  }
   }
 }, 20);
