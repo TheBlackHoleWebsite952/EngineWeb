@@ -1,4 +1,3 @@
-console.log("FLOPPY FISH JS IS ALIVE!");
 let fih = document.getElementById("fih");
 let velocity = 0;
 let gravity = 0.2;
@@ -6,6 +5,7 @@ let gameStarted2 = false;
 let scoreDisplay = document.getElementById("scoreDisplay");
 let score = 0;
 let start = document.getElementById("start");
+let obstacleX = 400
 let gameArea2 = document.getElementById("gameArea2");
 
 gameArea2.addEventListener("pointerdown", function() {
